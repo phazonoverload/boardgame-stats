@@ -28,7 +28,7 @@
 		"express-handlebars": "^8.0.1",
 		"express-rate-limit": "^7.5.0",
 		"fast-jwt": "^3.3.1",
-		"js-yaml": "^4.1.0",
+		"js-yaml": "^4.1.1",
 		"qs": "^6.10.2",
 		"sqlite": "^5.1.1",
 		"sqlite3": "^5.1.7"
