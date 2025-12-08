@@ -23,7 +23,7 @@
 		"@azure/core-auth": "^1.10.1",
 		"@mozilla/readability": "^0.5.0",
 		"eta": "^1.14.2",
-		"express": "^5.1.0",
+		"express": "^5.2.1",
 		"express-fileupload": "^1.1.8",
 		"express-handlebars": "^8.0.1",
 		"express-rate-limit": "^7.5.0",
